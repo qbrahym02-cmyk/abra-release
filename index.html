@@ -137,13 +137,13 @@
 <header class="hero">
   <div class="wrap">
     <img class="logo" src="assets/logo.png" alt="Abra">
-    <div class="version-chip"><span class="dot"></span> الإصدار <b>13.3.1</b> — «تحصين الإطلاق + وضوح المنصات» متاح الآن</div>
+    <div class="version-chip"><span class="dot"></span> الإصدار <b>13.3.2</b> — «أخطاء أكدها المالك» متاح الآن</div>
     <h1>وكيل الذكاء الاصطناعي الذي<br><span class="grad">يعمل على جهازك</span> مباشرة</h1>
     <p class="sub">أبرا سطح مكتب — منصة وكلاء كاملة: حسابك كله أمامك الآن — لوحة قيادة باستخدامك، وتبويب اشتراكات كامل، وجرس يصلك كل جديد، وخدمة عملاء فورية. ملفاتك لا تغادر جهازك.</p>
     <div class="dl-row">
-      <a class="btn-dl primary" href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.1/Abra-Setup-13.3.1.exe">🪟 ويندوز <small>Abra-Setup-13.3.1.exe</small></a>
-      <a class="btn-dl" href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.1/Abra-Setup-13.3.1-arm64.dmg">🍎 ماك (أبل سيليكون) <small>arm64 · dmg</small></a>
-      <a class="btn-dl" href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.1/Abra-Setup-13.3.1.AppImage">🐧 لينكس <small>AppImage</small></a>
+      <a class="btn-dl primary" href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.2/Abra-Setup-13.3.2.exe">🪟 ويندوز <small>Abra-Setup-13.3.2.exe</small></a>
+      <a class="btn-dl" href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.2/Abra-Setup-13.3.2-arm64.dmg">🍎 ماك (أبل سيليكون) <small>arm64 · dmg</small></a>
+      <a class="btn-dl" href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.2/Abra-Setup-13.3.2.AppImage">🐧 لينكس <small>AppImage</small></a>
     </div>
     <div class="os-note">جميع المنصات الثلاث · التحديث التلقائي مدمج · بلا تسجيل دخول للاستكشاف</div>
     <div class="stats reveal">
@@ -158,42 +158,43 @@
 <section id="new">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">جديد الإصدار 13.3.1</div>
-      <h2>تحصين الإطلاق + وضوح المنصات</h2>
-      <p>جولة ما بعد v13.3.0: تسليم تحصين الإطلاق التجاري (P201/P202) للمستخدمين عبر التحديث التلقائي — أمن المرفقات والطرفية وشاشة الدخول وتحصين السيرفر — مع إصلاح تعارض الهوية التوثيقية: التطبيق يعمل على المنصات الثلاث والدليل يقولها الآن بمصفوفة توافق صادقة لكل قدرة.</p>
+      <div class="kicker">جديد الإصدار 13.3.2</div>
+      <h2>أخطاء أكدها المالك</h2>
+      <p>جولة إصلاح الأربعة التي أكدها المالك بنفسه في الإصدار السابق — كل إصلاح جذري بمسببه المُقاس على الحزمة المنشورة: قائمة المحادثات المقصوصة كلياً · مبدّل Lite/Max بلا مرساة (فخ CSS صامت) · التسمية التلقائية المجمّدة · شريط الاستخدام الزخرفي — وكلها في طبقة العرض بلا أي تغيير في مسارات البيانات.</p>
     </div>
         <div class="new-grid">
       <div class="new-card reveal">
-        <span class="badge">أمن</span>
-        <h3>🛡️ سجل قدرات المرفقات</h3>
-        <p>لا مسار يركب مرفقات رسالتك خارج التسجيل: منتقي الملفات يسجل كل اختيار، وقناة attach:register المحروسة وحدها تحل مسارات الإفلات واللصق عبر webUtils.</p>
+        <span class="badge">إصلاح</span>
+        <h3>⋯ قائمة المحادثات تعمل</h3>
+        <p>زر النقاط الثلاث بجانب كل محادثة كان يفتح قائمة مقصوصة كلياً (خاصية الاقتطاع على الصف نفسه تحجبها بالكامل) فبدا ميتاً — القائمة الآن عائمة ومثبتة على الزر داخل نافذة العرض دائماً: تثبيت · تصدير ZIP · نسخة · إعادة تسمية · نقل لمشروع · حذف.</p>
       </div>
       <div class="new-card reveal">
-        <span class="badge">أسرار</span>
-        <h3>🛡️ حقن .env صار اختيارياً</h3>
-        <p>قنوات الطرفية لا تمرر متغيرات ملف .env إلا بمعامل withEnv صريح — لا سرّ يصل إلى أمر لم يطلبه المستخدم عمداً (موائمة مع عقد run_command).</p>
+        <span class="badge">إصلاح</span>
+        <h3>🌀 مبدّل Lite/Max يظهر</h3>
+        <p>قائمة المبدّل كانت تخرج من حافة النافذة في العربية وتغطي إطار حقل الإدخال — السبب أعمق من الاتجاه: مرساتها كانت بصيغة CSS غير صالحة يتجاهلها المتصفح بصمت. صيغة صالحة + حارس بناء جديد يمنع هذه الفئة نهائياً.</p>
       </div>
       <div class="new-card reveal">
-        <span class="badge">صدق</span>
-        <h3>🛡️ لافتة السيرفر المخصص</h3>
-        <p>شاشة الدخول تعلن بصوت عالٍ أنك متصل بسيرفر غير الرسمي قبل أن تكتب بريدك وكلمة مرورك — تحويل بيانات الاعتماد صار عليه أن ينجو من لافتة مرئية.</p>
+        <span class="badge">إصلاح</span>
+        <h3>🏷️ التسمية التلقائية للمحادثات</h3>
+        <p>نداء العنوان المعلّق كان يجمّد الميزة للأبد — مهلة 8 ثوانٍ الآن ثم يُطبَّق العنوان الاحتياطي المحلي (أول سطر من رسالتك) ولا تبقى محادثة باسم «محادثة جديدة».</p>
       </div>
       <div class="new-card reveal">
-        <span class="badge">سيرفر</span>
-        <h3>🛡️ تحصين السيرفر</h3>
-        <p>مقارنة زمنية-آمنة للسر في model-probe + إغلاق TOCTOU في استرداد الرصيد بمعاملة Serializable + سماحية past_due بـ7 أيام + proxy المعاينة لا يمرر Authorization.</p>
-      </div>
-      <div class="new-card reveal">
-        <span class="badge">منصات</span>
-        <h3>📐 مصفوفة توافق صادقة</h3>
-        <p>دليل المميزات يقول الآن «Windows · macOS · Linux» بجدول لكل قدرة على كل منصة: ما يعمل كاملاً (التحكم بالجهاز · المونتاج · الألعاب) وما له قيده الصريح (تسجيل الماكرو · brew ffmpeg على ماك · أتمتة Office حصر COM).</p>
+        <span class="badge">إصلاح</span>
+        <h3>💰 الاستخدام الحقيقي</h3>
+        <p>قسم «الاستخدام» في قائمة المستخدم ولوحة القيادة صار يعرض رصيدك الحقيقي الحي + المستهلك فعلياً هذا الشهر من دفتر الخادم — بدل شريط زخرفي بقي صفراً للأبد وقيم وصول سالبة لحسابات الحزم.</p>
       </div>
       <div class="new-card reveal">
         <span class="badge">جودة</span>
-        <h3>🧪 مثبّت حياً ومُوثّق</h3>
-        <p>برهان v1331-asar-check على الحزمة المشحونة (58 فحصاً: عقود الجولة في البايتات الفعلية) — البطارية 105/105 + tsc/eslint نظيفة + vitest السيرفر 2118/2118.</p>
+        <h3>🧪 برهان على البايتات المشحونة</h3>
+        <p>برهان v1332-asar-check على الحزمة الفعلية (63 فحصاً: عقود الجولة الأربعة في البايتات + حارس camelCase + رجعي للأجيال السابقة) — البطارية 105/105 + tsc/eslint نظيفة.</p>
       </div>
-    </div></section>
+      <div class="new-card reveal">
+        <span class="badge">تحديث</span>
+        <h3>⬆️ الترقية من أي 12.x / 13.x</h3>
+        <p>التحديث التلقائي يعمل من أي إصدار 12.x أو 13.x مثبّت — التطبيق يلتقط الإصدار ويثبته عند إعادة التشغيل، والقناة محمية ببصمات sha512.</p>
+      </div>
+    </div>
+</section>
 
 <section id="features" class="alt">
   <div class="wrap">
@@ -260,18 +261,18 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="kicker">التحميل</div>
-      <h2>الإصدار 13.3.1 — المنصات الثلاث</h2>
+      <h2>الإصدار 13.3.2 — المنصات الثلاث</h2>
       <p>نفس المحرك، ثلاث تغليفات احترافية — والتحديث التلقائي يعمل من أي إصدار 12.x/13.x مثبت.</p>
     </div>
     <div class="reveal">
       <table>
         <thead><tr><th>المنصة</th><th>الملف</th><th>المعمارية</th><th>التحميل</th></tr></thead>
         <tbody>
-          <tr><td><span class="os-ico">🪟</span> ويندوز</td><td>Abra-Setup-13.3.1.exe</td><td>x64</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.1/Abra-Setup-13.3.1.exe">مثبّت NSIS</a></td></tr>
-          <tr><td><span class="os-ico">🐧</span> لينكس</td><td>Abra-Setup-13.3.1.AppImage</td><td>x64</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.1/Abra-Setup-13.3.1.AppImage">AppImage (الموصى به)</a></td></tr>
-          <tr><td><span class="os-ico">🐧</span> لينكس</td><td>Abra-Setup-13.3.1.deb</td><td>x64</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.1/Abra-Setup-13.3.1.deb">دبيان / أوبونتو</a></td></tr>
-          <tr><td><span class="os-ico">🍎</span> ماك</td><td>Abra-Setup-13.3.1-arm64.dmg</td><td>أبل سيليكون</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.1/Abra-Setup-13.3.1-arm64.dmg">dmg</a></td></tr>
-          <tr><td><span class="os-ico">🍎</span> ماك</td><td>Abra-Setup-13.3.1-x64.dmg</td><td>إنتل</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.1/Abra-Setup-13.3.1-x64.dmg">dmg</a></td></tr>
+          <tr><td><span class="os-ico">🪟</span> ويندوز</td><td>Abra-Setup-13.3.2.exe</td><td>x64</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.2/Abra-Setup-13.3.2.exe">مثبّت NSIS</a></td></tr>
+          <tr><td><span class="os-ico">🐧</span> لينكس</td><td>Abra-Setup-13.3.2.AppImage</td><td>x64</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.2/Abra-Setup-13.3.2.AppImage">AppImage (الموصى به)</a></td></tr>
+          <tr><td><span class="os-ico">🐧</span> لينكس</td><td>Abra-Setup-13.3.2.deb</td><td>x64</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.2/Abra-Setup-13.3.2.deb">دبيان / أوبونتو</a></td></tr>
+          <tr><td><span class="os-ico">🍎</span> ماك</td><td>Abra-Setup-13.3.2-arm64.dmg</td><td>أبل سيليكون</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.2/Abra-Setup-13.3.2-arm64.dmg">dmg</a></td></tr>
+          <tr><td><span class="os-ico">🍎</span> ماك</td><td>Abra-Setup-13.3.2-x64.dmg</td><td>إنتل</td><td><a href="https://github.com/qbrahym02-cmyk/abra-release/releases/download/v13.3.2/Abra-Setup-13.3.2-x64.dmg">dmg</a></td></tr>
         </tbody>
       </table>
       <p class="tbl-note">بصمات SHA-256 لكل ملف ضمن صفحة <a href="https://github.com/qbrahym02-cmyk/abra-release/releases" style="color:var(--accent)">الإصدارات</a> — تحقق منها قبل التثبيت (الحزم غير موقعة رقمياً حالياً).</p>
